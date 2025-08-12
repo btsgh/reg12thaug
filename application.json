@@ -20,6 +20,14 @@
     {
       "id": "Page1",
       "isDefault": true
+    },
+    {
+      "id": "all",
+      "isDefault": false
+    },
+    {
+      "id": "Setup",
+      "isDefault": false
     }
   ],
   "unpublishedApplicationDetail": {
